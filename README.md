@@ -79,3 +79,4 @@ python main.py --mode 'Test' --image_dir <SLIDE FEATURE PATH> --ann_path <CAPTIO
 * PyTorch (1.10.0+cu111)
 * torchvision (0.11.0+cu111)
 
+# MI-Gen_temp
